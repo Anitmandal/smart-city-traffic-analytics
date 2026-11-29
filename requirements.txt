@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+geopandas
+scikit-learn
+xgboost
+folium
+streamlit-folium
+plotly
+sqlalchemy
+psycopg2
+python-dotenv
+statsmodels
