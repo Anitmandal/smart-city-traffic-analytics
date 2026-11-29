@@ -9,18 +9,26 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Add project directory to Python path
 sys.path.insert(0, str(BASE_DIR))
 
+# Import database setup and theme
 from startup import setup_database
+from app.theme import apply_theme
 
+# Streamlit page configuration
 st.set_page_config(
     page_title="Smart City Analytics Platform",
     page_icon="🏙️",
     layout="wide"
 )
 
+# Apply dark navy and cyan theme
+apply_theme()
+
 # Initialize database
 setup_database()
 
+# Main dashboard title
 st.title("🏙️ Smart City Traffic & Accident Analytics")
+
 st.markdown("---")
 
 st.markdown("""
